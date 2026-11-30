@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.10](https://github.com/alrayyes/deploy-ssh/compare/1.5.9...1.5.10) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** bump alrayyes/hush-hush-cli from 1.24.14 to 1.24.15 ([#138](https://github.com/alrayyes/deploy-ssh/issues/138)) ([d9ca6b3](https://github.com/alrayyes/deploy-ssh/commit/d9ca6b36df5c2489399f4498d57fc07b6599effa))
+
 ## [1.5.9](https://github.com/alrayyes/deploy-ssh/compare/1.5.8...1.5.9) (2026-11-23)
 
 
