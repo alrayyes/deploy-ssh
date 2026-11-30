@@ -1,7 +1,7 @@
 # A named stage rather than COPY --from=<image>: Dependabot's Docker updater reads FROM
 # lines and nothing else, so this is what lets it raise a pull request for a new
 # hush-hush-cli release. It is only a source for the COPY below, never the final image.
-FROM ghcr.io/alrayyes/hush-hush-cli:1.24.14@sha256:028f75990b336760a53204244e1733c422c31efb2ed40348c9996980c0be1167 AS hush-hush-cli
+FROM ghcr.io/alrayyes/hush-hush-cli:1.24.15@sha256:b92c588837d9b1c99aebe26a60ad108db31146b11e2e7763c1f667f41720838c AS hush-hush-cli
 
 FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 
