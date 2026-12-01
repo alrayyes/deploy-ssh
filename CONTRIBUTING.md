@@ -4,9 +4,9 @@
 
 - **bun** `1.3.14`, pinned in `.bun-version`. It installs the dev dependencies
   and runs the hooks; there is no node in this repo any more.
-- **Docker**, to build the image, to run hadolint and to run Vale.
-- [gitleaks](https://github.com/gitleaks/gitleaks) on your `PATH`. The hooks
-  run it, and the `gitleaks` workflow runs it in CI.
+- **Docker**, to build the image and to run hadolint, Vale and
+  [gitleaks](https://github.com/gitleaks/gitleaks). The hooks and the `gitleaks`
+  workflow run gitleaks from the image `.github/gitleaks/Dockerfile` pins.
 
 That is the whole toolchain. Everything else arrives through `bun install`.
 
@@ -65,9 +65,9 @@ if there is one copy of each:
   a hook rewriting files under a push leaves the pushed commit and your working
   tree disagreeing about what was reviewed.
 
-The first `bun run lint:mechanics` downloads ltex-ls-plus, which is about
-300 MB because it ships its own JVM. It caches outside the repository under
-`$XDG_CACHE_HOME`, so that is once per machine and a few seconds thereafter.
+`bun run lint:mechanics` checks grammar with the image
+`.github/ltex/Dockerfile` pins, so it needs Docker and nothing else. The first
+run pulls the image.
 The pre-push hook runs it only on the Markdown in your push, and on all of it
 when `.ltex.json` or `scripts/lint-mechanics.sh` changed. CI, and
 `bun run lint:mechanics` by hand, check every document.
