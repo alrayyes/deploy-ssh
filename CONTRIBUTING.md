@@ -4,9 +4,9 @@
 
 - **bun** `1.3.14`, pinned in `.bun-version`. It installs the dev dependencies
   and runs the hooks; there is no node in this repo any more.
-- **Docker**, to build the image, to run hadolint and to run Vale.
-- [gitleaks](https://github.com/gitleaks/gitleaks) on your `PATH`. The hooks
-  run it, and the `gitleaks` workflow runs it in CI.
+- **Docker**, to build the image and to run hadolint, Vale and
+  [gitleaks](https://github.com/gitleaks/gitleaks). The hooks and the `gitleaks`
+  workflow run gitleaks from the image `.github/gitleaks/Dockerfile` pins.
 
 That is the whole toolchain. Everything else arrives through `bun install`.
 
