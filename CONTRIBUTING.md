@@ -4,7 +4,7 @@
 
 - **bun** `1.3.14`, pinned in `.bun-version`. It installs the dev dependencies
   and runs the hooks; there is no node in this repo any more.
-- **Docker**, to build the image and to run hadolint.
+- **Docker**, to build the image, to run hadolint and to run Vale.
 - [gitleaks](https://github.com/gitleaks/gitleaks) on your `PATH`. The hooks
   run it, and the `gitleaks` workflow runs it in CI.
 
@@ -71,8 +71,10 @@ The first `bun run lint:mechanics` downloads ltex-ls-plus, which is about
 The pre-push hook runs it only on the Markdown in your push, and on all of it
 when `.ltex.json` or `scripts/lint-mechanics.sh` changed. CI, and
 `bun run lint:mechanics` by hand, check every document.
-Vale fetches its style packages into `styles/` on first run; both of those
-directories are gitignored.
+`scripts/vale.sh` runs Vale from a
+[container image](https://github.com/alrayyes/vale) that carries both style
+packages, so nothing downloads Vale or its styles. `.github/vale/Dockerfile` is
+the one place the image is pinned, and Dependabot bumps it there.
 
 The `gitleaks` workflow scans the full history on every pull request and push
 to `main`, and is never path-filtered, because a secret can land in any file.
