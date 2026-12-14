@@ -3,7 +3,7 @@
 # hush-hush-cli release. It is only a source for the COPY below, never the final image.
 FROM ghcr.io/alrayyes/hush-hush-cli:1.29.0@sha256:fde0707deed7884de8bcd207536d7f4c5f9736164f9bb0b4e34bf8aa9f8b040c AS hush-hush-cli
 
-FROM alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 # What a deploy job needs, in the image rather than installed on every run.
 #
