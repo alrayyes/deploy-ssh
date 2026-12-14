@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.13](https://github.com/alrayyes/deploy-ssh/compare/1.5.12...1.5.13) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump alpine from 3.24.4 to 3.25.0 ([#157](https://github.com/alrayyes/deploy-ssh/issues/157)) ([d45f267](https://github.com/alrayyes/deploy-ssh/commit/d45f267f2776507401f3633982a01a3454473afb))
+* **deps:** bump alrayyes/hush-hush-cli from 1.25.0 to 1.29.0 ([#158](https://github.com/alrayyes/deploy-ssh/issues/158)) ([7ef83f0](https://github.com/alrayyes/deploy-ssh/commit/7ef83f0babbf17a19c46d58f31bd364b20c9aa5b))
+
 ## [1.5.12](https://github.com/alrayyes/deploy-ssh/compare/1.5.11...1.5.12) (2026-12-07)
 
 
